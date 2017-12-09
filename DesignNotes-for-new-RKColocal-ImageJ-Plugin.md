@@ -3,7 +3,7 @@
 Future notes will go here...  time to get organized!
 
 ### TO DO 
-## Ellen
+#### Ellen
 1. Continue to write MTKT test Op
 2. Update AutoThreshold Op ... fix tests
 3. Update Pearsons methods to optionally include threshold... also, rename as they are Costes methods...
