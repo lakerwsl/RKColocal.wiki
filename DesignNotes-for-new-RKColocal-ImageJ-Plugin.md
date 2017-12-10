@@ -1,6 +1,17 @@
 ## Welcome to the RKColocal wiki!
 
-Future notes will go here...  time to get organized!
+This is a place for us to gather our thoughts on design / layout of the new ImageJ(2) RKColocal plugin.  
+
+### General Plugin Structure
+INPUT: two images, same size (perhaps give user option to choose two channels?); 'other parameters'
+
+PRE-PROCESSING: Costes Autothreshold (method from Coloc2), before Pearsons/Manders/others?; perhaps offer other thresholding methods as well (manual?)
+
+COLOC ALGORITHMS: [ICQ](https://github.com/imagej/imagej-ops/commit/86c855191b61a1233c655bfca418a324a4a48615); [KendallTauBRank](https://github.com/imagej/imagej-ops/commit/df83a833e5b4f399e03ba06b9d6623aed91dadb1); Manders; Costes-Pearsons; MTKT ...
+
+BLOCK SHUFFLE to calculate P-VALUE
+
+OUTPUT: calculated coloc measures (both with and without thresholding?); p-values
 
 ### TO DO 
 #### Ellen
