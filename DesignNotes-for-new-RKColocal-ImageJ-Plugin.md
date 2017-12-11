@@ -5,7 +5,7 @@ This is a place for us to gather our thoughts on design / layout of the new Imag
 ### General Plugin Structure
 INPUT: two images, same size (perhaps give user option to choose two channels?); 'other parameters'
 
-PRE-PROCESSING: Costes Autothreshold (method from Coloc2), before Pearsons/Manders/others?; perhaps offer other thresholding methods as well (manual?)
+PRE-PROCESSING: Costes AutoThresholdRegression (method from Coloc2), before Pearsons/Manders/others? - should it be mandatory?... ie) default is to run Costes AutoThresholdRegression unless user applies different threshold method? - so also perhaps offer other thresholding methods as well (should we include manual settings?)
 
 COLOC ALGORITHMS: [ICQ](https://github.com/imagej/imagej-ops/commit/86c855191b61a1233c655bfca418a324a4a48615); [KendallTauBRank](https://github.com/imagej/imagej-ops/commit/df83a833e5b4f399e03ba06b9d6623aed91dadb1); Manders; Costes-Pearsons; MTKT ...
 
